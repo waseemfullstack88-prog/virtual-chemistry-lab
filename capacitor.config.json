@@ -1,0 +1,5 @@
+{
+  "appId": "com.virtualchemlab.app",
+  "appName": "Virtual Chem Lab",
+  "webDir": "dist"
+}
